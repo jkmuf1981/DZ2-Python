@@ -1,4 +1,4 @@
-sequence = list(range(18, 0, -4))
+num = list(range(18, 0, -4))
 
 
-print(sequence)
+print(num)
